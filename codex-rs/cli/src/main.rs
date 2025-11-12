@@ -77,7 +77,7 @@ enum Subcommand {
     /// Remove stored authentication credentials.
     Logout(LogoutCommand),
 
-    /// [experimental] Run Codex as an MCP server and manage MCP servers.
+    /// [experimental] Manage MCP servers.
     Mcp(McpCli),
 
     /// [experimental] Run the Codex MCP server (stdio transport).
